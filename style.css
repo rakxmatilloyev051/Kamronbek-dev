@@ -1,0 +1,152 @@
+.container{
+    height: 1000px;
+      width: 700px;
+      background-color: rgba(182, 220, 255, 0.767);
+      border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+}
+.navbar{
+    height: 70px;
+    width: 700px;
+    background-color: rgb(0, 143, 187);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    
+
+}
+.st{
+    font-size:19px;
+    position: relative;
+    top: 20px;
+    right: 230px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.b{
+    font-size: 17px;
+    position: relative;
+    bottom: 17px;
+    left: 120px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.A{
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    bottom: 53px;
+    left: 210px;
+}
+.K{
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    bottom: 89px;
+    left: 270px;
+}
+.ism{
+    width: 300px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 7px;
+    position: relative;
+    top: 70px;
+}
+img{
+    border-radius: 50%;
+    border: 3px solid rgb(255, 255, 255);
+    width: 100px;
+    height: 70px;
+    position:relative;
+    bottom: 36px;
+}
+.I{
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    bottom: 40px;
+}
+.Q{
+    font-size:13px ;
+    position: relative;
+    bottom: 50px;
+}
+.kn{
+    position: relative;
+    bottom: 50px;
+    background-color: green;
+    border-radius: 10px;
+}
+.butt{
+    position: relative;
+    top: 50px;
+    right: 250px;
+    font-size: 30px;
+}
+.box{
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    background-color: aqua;
+    top: 230px;
+    right: 220px;
+    border-radius: 10px;
+}
+.box1{
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    background-color: bisque;
+    top: 75px;
+    left: 10px;
+    border-radius: 10px;
+}
+.box2{
+    position: relative;
+    width: 180px;
+    height: 200px;
+    border: 3px solid black;
+    background-color: bisque;
+    bottom: 100px;
+    left: 230px;
+    border-radius: 10px;
+}
+.la{
+    position: relative;
+    top: 50px;
+    right: 500px;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.hj{
+    position: relative;
+    right: 450px;
+}
+.ho{
+    position: relative;
+    right: 450px;
+}
+.rr{
+    position: relative;
+    right: 450px;
+}
+.jj{
+    position: relative;
+    right: 450px;
+}
+.box5{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid;
+    left: 200px;
+    bottom: 50px;
+    background-color: #fff;
+}
+.gg{
+    background-color: blue;
+    width: 100px;
+    height: 40px;
+    color: white;
+}
